@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "name": "iphone 15pro",
+      "price": "80000",
+      "category": "mobiles",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "samsung",
+      "price": "30000",
+      "category": "mobiles"
+    },
+    {
+      "id": "4",
+      "name": "vivo",
+      "price": "50000",
+      "category": "mobiles"
+    }
+  ]
+}
